@@ -1,18 +1,19 @@
 {
   "name": "my-web-course",
   "version": "1.0.0",
-  "description": "homworke 1",
+  "description": "домашні завдання з  курсу веб розробки",
   "main": "index.js",
   "scripts": {
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "dev": "live-server"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Myron-vs/my-web-course.git"
   },
   "keywords": [],
-  "author": "",
+  "author": "Myron-vs",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
@@ -20,6 +21,7 @@
   },
   "homepage": "https://github.com/Myron-vs/my-web-course#readme",
   "devDependencies": {
-    "prettier": "^3.10.1"
+    "prettier": "^3.10.1",
+    "live-server": "^1.2.2"
   }
 }
