@@ -6,8 +6,187 @@
     <title>Document</title>
   </head>
   <body>
-    <header></header>
-    <main></main>
-    <footer></footer>
+    <header>
+      <a href="#">домашні рецепти</a>
+      <nav>
+        <a href="#features">що всередині</a>
+        <a href="#pricing">тарифи</a>
+        <a href="#faq">питання</a>
+        <a href="#signup">підписка</a>
+      </nav>
+    </header>
+    <main>
+      <section id="hero">
+        <h1>смачно вдома - твоя кулінарна книга</h1>
+        <p>
+          СмачноВдома допомагає зберігати улюблені домашні рецепти, планувати
+          меню на тиждень і складати список покупок. Для всіх, хто любить
+          готувати та не хоче губити бабусині рецепти.
+        </p>
+        <img
+          src="images/image.png"
+          alt="кухоні прилади"
+          width="500"
+          height="300"
+        />
+      </section>
+      <section id="features">
+        <h2>що всередині</h2>
+        <ul>
+          <li>Особиста кулінарна книга з усіма твоїми рецептами</li>
+          <li>Фото страв, час приготування та кількість порцій</li>
+          <li>
+            Категорії: перші страви, другі страви, випічка, десерти, заготовки
+          </li>
+          <li>Позначки «хочу спробувати», «готую часто» та «улюблене»</li>
+          <li>Автоматичний список покупок за обраними рецептами</li>
+        </ul>
+
+        <h3>Як почати за 3 кроки</h3>
+        <ol>
+          <li>Зареєструйся за хвилину.</li>
+          <li>Додай свої перші рецепти до кулінарної книги.</li>
+          <li>Склади меню на тиждень і отримай список покупок.</li>
+        </ol>
+      </section>
+      <section id="pricing">
+        <h2>тарифи</h2>
+        <table>
+          <caption>
+            Порівняння тарифів СмачноВдома
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">Можливість</th>
+              <th scope="col">Безкоштовний</th>
+              <th scope="col">Кухар</th>
+              <th scope="col">Шеф</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Ціна на місяць</th>
+              <td>0 грн</td>
+              <td>79 грн</td>
+              <td>149 грн</td>
+            </tr>
+            <tr>
+              <th scope="row">Рецептів у книзі</th>
+              <td>До 30</td>
+              <td>До 300</td>
+              <td>Без обмежень</td>
+            </tr>
+            <tr>
+              <th scope="row">Планувальник меню</th>
+              <td>Ні</td>
+              <td>Так</td>
+              <td>Так</td>
+            </tr>
+            <tr>
+              <th scope="row">Список покупок</th>
+              <td>Вручну</td>
+              <td>Автоматичний</td>
+              <td>Автоматичний з підрахунком вартості</td>
+            </tr>
+            <tr>
+              <th scope="row">Пробний період</th>
+              <td colspan="3">14 днів безкоштовно для всіх тарифів</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="faq">
+        <h2>поширені питання</h2>
+        <details>
+          <summary>Чи можна користуватися СмачноВдома безкоштовно?</summary>
+          <p>
+            Так, безкоштовний тариф дозволяє зберегти до 30 рецептів і
+            залишається безкоштовним без обмежень у часі.
+          </p>
+        </details>
+        <details>
+          <summary>Чи можна поділитися рецептом з рідними?</summary>
+          <p>
+            Так, кожен рецепт можна надіслати посиланням, навіть якщо отримувач
+            не має акаунта.
+          </p>
+        </details>
+        <details>
+          <summary>
+            Чи можна перерахувати інгредієнти на іншу кількість порцій?
+          </summary>
+          <p>
+            Так, достатньо вказати потрібну кількість порцій, і кількість усіх
+            інгредієнтів зміниться автоматично.
+          </p>
+        </details>
+      </section>
+      <section id="signup">
+        <h2>підписка</h2>
+        <form action="#" method="post">
+          <p>
+            <label for="name">Ім'я</label>
+            <input type="text" id="name" name="name" required />
+          </p>
+          <p>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+          </p>
+          <p>
+            <label for="phone">Телефон</label>
+            <input type="tel" id="phone" name="phone" />
+          </p>
+          <p>
+            <label for="plan">Тариф</label>
+            <select id="plan" name="plan">
+              <option value="free">Безкоштовний</option>
+              <option value="cook">Кухар</option>
+              <option value="chef">Шеф</option>
+            </select>
+          </p>
+          <fieldset>
+            <legend>Формат сповіщень</legend>
+            <input
+              type="radio"
+              id="notify-email"
+              name="notify"
+              value="email"
+              checked
+            />
+            <label for="notify-email">Email</label>
+            <input
+              type="radio"
+              id="notify-telegram"
+              name="notify"
+              value="telegram"
+            />
+            <label for="notify-telegram">Телеграм</label>
+          </fieldset>
+          <p>
+            <input type="checkbox" id="agree" name="agree" required />
+            <label for="agree">Я погоджуюся з умовами використання</label>
+          </p>
+          <p>
+            <label for="message">Улюблена страва або побажання</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+          </p>
+          <button type="submit">Підписатися</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; 2026 СмачноВдома. Усі права захищено.</p>
+      <p>
+        Пишіть нам:
+        <a href="mailto:hello@smachnovdoma.example"
+          >hello@smachnovdoma.example</a
+        >
+      </p>
+      <ul>
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">Telegram</a></li>
+        <li><a href="#">Facebook</a></li>
+      </ul>
+    </footer>
   </body>
 </html>
