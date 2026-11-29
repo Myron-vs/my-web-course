@@ -1,0 +1,185 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: 'Agrave Pro', cursive;
+  font-size: 16px;
+  line-height: 1.6;
+  background-color: #fffbeb;
+  color: #292524;
+}
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+  margin: 0 0 1rem;
+  color: #292524;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+h2 {
+  font-size: 1.75rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+section {
+  padding: 3rem 0;
+}
+a {
+  text-decoration: none;
+  color: #c43917;
+}
+a:hover {
+  color: #9d9030;
+  transform: scale(1.05);
+}
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 0;
+}
+header nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+header {
+  border-bottom: 2px solid #c43917;
+}
+#hero {
+  text-align: center;
+}
+#features ul,
+#features ol {
+  padding-left: 1.5rem;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+caption {
+  padding: 0.75rem 0;
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: #b45309;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 0.75rem 1rem;
+  border: 1px solid #d6d3d1;
+  text-align: left;
+}
+
+thead th {
+  background-color: #b45309;
+  color: #ffffff;
+}
+
+tbody th {
+  background-color: #fef3c7;
+}
+details {
+  background-color: #fef3c7;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.75rem;
+}
+.signup-form {
+  max-width: 480px;
+  padding: 1.5rem;
+  background-color: #ffffff;
+  border: 1px solid #d6d3d1;
+  border-radius: 12px;
+}
+
+.signup-form label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: 700;
+}
+
+.signup-form input[type='text'],
+.signup-form input[type='email'],
+.signup-form input[type='tel'],
+.signup-form select,
+.signup-form textarea {
+  display: block;
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  font: inherit;
+  border: 1px solid #a8a29e;
+  border-radius: 6px;
+}
+
+.signup-form input:focus,
+.signup-form select:focus,
+.signup-form textarea:focus {
+  outline: 2px solid #b45309;
+  border-color: #b45309;
+}
+
+.signup-form input[type='radio'] + label,
+.signup-form input[type='checkbox'] + label {
+  display: inline;
+  font-weight: 400;
+}
+
+.signup-form fieldset {
+  margin: 0 0 1rem;
+  border: 1px solid #d6d3d1;
+  border-radius: 6px;
+}
+footer {
+  margin-top: 3rem;
+  padding: 2rem 0;
+  background: #292524;
+  color: #ffffff;
+}
+footer a {
+  color: #9d9030;
+}
+footer ul {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+.btn {
+  padding: 0.75rem 1.75rem;
+  font: inherit;
+  font-weight: 700;
+  color: #ffffff;
+  background-color: #b45309;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition:
+    background-color 0.3s,
+    transform 0.2s;
+}
+
+.btn:hover {
+  background-color: #78350f;
+  transform: translateY(-2px);
+}
